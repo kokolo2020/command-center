@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Command Center</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="#">
+          <span class="brand-mark">CC</span>
+          <span>
+            <strong>Command Center</strong>
+            <small>Everything in one place</small>
+          </span>
+        </a>
+
+        <nav class="nav-list" aria-label="Sections">
+          <button class="nav-item active" type="button" data-view="today">Today</button>
+          <button class="nav-item" type="button" data-view="projects">Projects</button>
+          <button class="nav-item" type="button" data-view="content">Content</button>
+          <button class="nav-item" type="button" data-view="money">Money</button>
+          <button class="nav-item" type="button" data-view="inbox">Inbox</button>
+        </nav>
+
+        <section class="sidebar-card">
+          <p>Focus mode</p>
+          <strong>DreamPop launch</strong>
+          <span>3 steps left before the next public update.</span>
+        </section>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Monday, June 22</p>
+            <h1>Your business cockpit</h1>
+          </div>
+          <button class="primary-action" type="button">Add task</button>
+        </header>
+
+        <section class="command-strip" aria-label="Quick actions">
+          <button class="command active" type="button">
+            <span>Plan</span>
+            <strong>Today</strong>
+          </button>
+          <button class="command" type="button">
+            <span>Create</span>
+            <strong>Video</strong>
+          </button>
+          <button class="command" type="button">
+            <span>Clean</span>
+            <strong>Email</strong>
+          </button>
+          <button class="command" type="button">
+            <span>Check</span>
+            <strong>Sales</strong>
+          </button>
+        </section>
+
+        <section class="hero-panel">
+          <div class="hero-copy">
+            <span class="status-pill">Live project</span>
+            <h2>DreamPop is the main mission today.</h2>
+            <p>Publish the smoother site, add the first video story, then prepare the next funny dream interpretation.</p>
+          </div>
+          <div class="hero-meter" aria-label="Launch readiness">
+            <strong>78%</strong>
+            <span>Launch ready</span>
+          </div>
+        </section>
+
+        <section class="metrics-grid" aria-label="Business overview">
+          <article class="metric">
+            <span class="metric-icon teal">D</span>
+            <p>DreamPop</p>
+            <strong>6 videos</strong>
+            <small>1 live on YouTube</small>
+          </article>
+          <article class="metric">
+            <span class="metric-icon coral">T</span>
+            <p>Tasks</p>
+            <strong>12 open</strong>
+            <small>4 important today</small>
+          </article>
+          <article class="metric">
+            <span class="metric-icon amber">M</span>
+            <p>Monthly goal</p>
+            <strong>$0.99</strong>
+            <small>Premium starter price</small>
+          </article>
+          <article class="metric">
+            <span class="metric-icon blue">I</span>
+            <p>Inbox</p>
+            <strong>Cleaner</strong>
+            <small>Yahoo cleanup in progress</small>
+          </article>
+        </section>
+
+        <section class="work-grid">
+          <article class="panel project-panel">
+            <div class="panel-head">
+              <div>
+                <p>Projects</p>
+                <h2>Active work</h2>
+              </div>
+              <button class="icon-button" type="button" aria-label="Open project settings">...</button>
+            </div>
+
+            <div class="project-list">
+              <button class="project active" type="button">
+                <span class="project-dot teal"></span>
+                <span>
+                  <strong>DreamPop website</strong>
+                  <small>Mobile design, YouTube, premium plan</small>
+                </span>
+                <em>78%</em>
+              </button>
+              <button class="project" type="button">
+                <span class="project-dot coral"></span>
+                <span>
+                  <strong>Dream videos</strong>
+                  <small>Write, record, upload, schedule</small>
+                </span>
+                <em>35%</em>
+              </button>
+              <button class="project" type="button">
+                <span class="project-dot amber"></span>
+                <span>
+                  <strong>Command Center</strong>
+                  <small>One dashboard for daily work</small>
+                </span>
+                <em>20%</em>
+              </button>
+            </div>
+          </article>
+
+          <article class="panel task-panel">
+            <div class="panel-head">
+              <div>
+                <p>Next steps</p>
+                <h2>Today list</h2>
+              </div>
+              <span class="count-pill">4 due</span>
+            </div>
+
+            <label class="task done">
+              <input type="checkbox" checked />
+              <span>Deploy lighter DreamPop page to Netlify</span>
+            </label>
+            <label class="task">
+              <input type="checkbox" />
+              <span>Test DreamPop on phone</span>
+            </label>
+            <label class="task">
+              <input type="checkbox" />
+              <span>Add first dream video details and comments flow</span>
+            </label>
+            <label class="task">
+              <input type="checkbox" />
+              <span>Plan next three dream shorts</span>
+            </label>
+          </article>
+
+          <article class="panel calendar-panel">
+            <div class="panel-head">
+              <div>
+                <p>Content calendar</p>
+                <h2>This week</h2>
+              </div>
+              <button class="ghost-action" type="button">View</button>
+            </div>
+
+            <div class="calendar-row">
+              <time>Mon</time>
+              <span>Slow-motion chase video page</span>
+            </div>
+            <div class="calendar-row">
+              <time>Wed</time>
+              <span>Funny teeth dream short</span>
+            </div>
+            <div class="calendar-row">
+              <time>Fri</time>
+              <span>Ask viewers for dream comments</span>
+            </div>
+          </article>
+
+          <article class="panel inbox-panel">
+            <div class="panel-head">
+              <div>
+                <p>Email</p>
+                <h2>Inbox health</h2>
+              </div>
+              <span class="count-pill green">Good</span>
+            </div>
+
+            <div class="inbox-bars">
+              <div>
+                <span>Important</span>
+                <strong style="--bar: 68%"></strong>
+              </div>
+              <div>
+                <span>Newsletter</span>
+                <strong style="--bar: 24%"></strong>
+              </div>
+              <div>
+                <span>Social</span>
+                <strong style="--bar: 12%"></strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel idea-panel">
+            <div class="panel-head">
+              <div>
+                <p>Ideas</p>
+                <h2>DreamPop features</h2>
+              </div>
+            </div>
+
+            <div class="idea-cloud">
+              <span>Premium email</span>
+              <span>Dream journal</span>
+              <span>Vote next video</span>
+              <span>Private request</span>
+              <span>YouTube shorts</span>
+              <span>Funny comments</span>
+            </div>
+          </article>
+        </section>
+      </main>
+
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <button class="active" type="button">Today</button>
+        <button type="button">Projects</button>
+        <button type="button">Create</button>
+        <button type="button">Inbox</button>
+      </nav>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
